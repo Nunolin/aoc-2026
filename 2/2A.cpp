@@ -31,7 +31,6 @@ int main() {
         int num = color_to_int(c);
         int modulo = distance % 6;
 
-
         distance += num - modulo;
         if (modulo >= num) {
             distance += 6;
